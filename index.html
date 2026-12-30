@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Rejoice Atong Samuel, social media manager and freelance content creator in Abuja. Short-form video, campaign creative and carousels.">
+<meta property="og:title" content="Rejoice Atong Samuel, Social Media Manager & Freelance Content Creator">
+<meta property="og:description" content="Short-form video, campaign creative and carousels for brands in Abuja.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://rheesam.github.io/media/rejoice.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111110'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-style='italic' font-size='36' fill='%23F8F7F4' text-anchor='middle'%3ER%3C/text%3E%3C/svg%3E">
+<title>Rejoice Atong Samuel | Social Media Manager &amp; Freelance Content Creator</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Kodchasan:wght@500;600&family=Pinyon+Script&display=swap" rel="stylesheet">
+<style id="css">
+/* Layout idea: one calm off-white page, black pills for anything you can press, white cards for the work, lots of air. */
+:root{
+  --bg:#F8F7F4;
+  --ink:#111110;
+  --muted:#5F5E5A;
+  --line:rgba(17,17,16,.09);
+  --card:#FFFFFF;
+  --soft:#EFEDE8;
+  --sans:"DM Sans", "Helvetica Neue", Arial, sans-serif;
+  --pill:"Kodchasan", "DM Sans", Arial, sans-serif;
+  --script:"Pinyon Script", "Snell Roundhand", cursive;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.6;letter-spacing:-.011em;-webkit-font-smoothing:antialiased}
+img,video{max-width:100%;display:block}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer;letter-spacing:inherit}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:6px}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{text-wrap:balance}
+.wrap{width:min(1080px,100% - 48px);margin-inline:auto}
+section{border-top:1px solid var(--line);padding:104px 0}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:40;background:rgba(248,247,244,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav .in{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px;width:min(1240px,100% - 48px);margin-inline:auto}
+.logo{font-family:var(--script);font-size:30px;line-height:1;text-decoration:none;padding-top:4px}
+.pills{display:flex;gap:2px;list-style:none;margin:0;padding:0}
+.pills a{display:inline-flex;align-items:center;gap:.4rem;padding:.45rem .9rem;border-radius:999px;font-family:var(--pill);font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap;transition:background-color .22s,color .22s}
+.pills a .num{font-size:.72rem;letter-spacing:.08em;opacity:.45}
+.pills a:hover{background:rgba(17,17,16,.07)}
+.pills a.on{background:var(--ink);color:var(--bg)}
+.pills a.on .num{opacity:.78}
+
+/* buttons + the sliding arrow */
+.btn{display:inline-flex;align-items:center;gap:.625rem;min-height:48px;padding:0 1.375rem;border:0;border-radius:999px;background:var(--ink);color:var(--bg);font-size:1rem;font-weight:500;text-decoration:none;cursor:pointer}
+.btn.grey{background:#7A7975}
+.btn.light{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px rgba(17,17,16,.18)}
+.btn[aria-disabled="true"]{opacity:.6;cursor:not-allowed}
+.arw{position:relative;display:inline-block;flex-shrink:0;width:1.4em;height:.8em;overflow:hidden}
+.arw svg{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;transition:transform .5s cubic-bezier(.65,0,.35,1)}
+.arw svg+svg{transform:translateX(-115%)}
+@media (hover:hover){
+  a:hover .arw svg:first-child,button:hover:not(:disabled) .arw svg:first-child{transform:translateX(115%)}
+  a:hover .arw svg+svg,button:hover:not(:disabled) .arw svg+svg{transform:translateX(0)}
+}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;min-height:min(78vh,720px);padding:56px 0 72px}
+.hero h1{font-size:clamp(56px,7.4vw,92px);font-weight:600;line-height:1.02;letter-spacing:-.035em}
+.hero p{font-size:clamp(19px,1.9vw,23px);line-height:1.5;margin-top:26px;max-width:28ch}
+.hero .btn{margin-top:34px}
+.photo{justify-self:center;width:min(380px,100%);display:grid;justify-items:center}
+.photo .frame{width:100%;aspect-ratio:4/5;border-radius:999px 999px 28px 28px;overflow:hidden;background:var(--soft);animation:float 6s ease-in-out infinite}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.photo .shadow{width:58%;height:16px;margin-top:22px;border-radius:50%;background:radial-gradient(closest-side,rgba(17,17,16,.2),transparent);animation:shade 6s ease-in-out infinite}
+.photo .empty{height:100%;display:grid;place-items:center;color:var(--muted);font-size:14px}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-16px)}}
+@keyframes shade{0%,100%{transform:scaleX(1);opacity:1}50%{transform:scaleX(.82);opacity:.7}}
+
+/* section heads */
+.shead{display:flex;justify-content:space-between;align-items:center;gap:24px;margin-bottom:56px}
+.shead h2,.big{font-size:clamp(44px,5.6vw,64px);font-weight:600;line-height:1.05;letter-spacing:-.03em}
+.sub{color:var(--muted);font-size:clamp(18px,1.9vw,22px);line-height:1.5;margin-top:14px;max-width:34ch}
+
+/* about */
+.rows{display:grid}
+.row{display:grid;grid-template-columns:220px 1fr;gap:32px;padding:34px 0;border-top:1px solid var(--line)}
+.row:first-child{border-top:0;padding-top:0}
+.row h3{font-size:17px;font-weight:600}
+.row .body p{font-size:18px;line-height:1.65;max-width:60ch}
+.row .body p+p{margin-top:18px}
+.xp{display:grid}
+.xp>div{display:grid;grid-template-columns:minmax(160px,1fr) 1.4fr;gap:24px;padding:16px 0;border-bottom:1px solid var(--line)}
+.xp>div:first-child{padding-top:0}
+.xp>div:last-child{border-bottom:0}
+.xp b{font-weight:600;font-size:17px}
+.xp span{color:var(--muted);font-size:16px;line-height:1.55}
+.xp .d{display:block;font-size:13px;margin-top:2px}
+.btnrow{display:flex;flex-wrap:wrap;gap:12px;margin-top:40px;padding-left:252px}
+
+/* work */
+.badge{position:relative;flex-shrink:0;width:132px;height:132px;color:var(--ink);text-decoration:none}
+.badge svg.ring{position:absolute;inset:0;width:100%;height:100%;animation:spin 18s linear infinite}
+.badge text{font-family:var(--pill);font-size:11.5px;font-weight:600;fill:currentColor}
+.badge .mid{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:24px}
+@keyframes spin{to{transform:rotate(360deg)}}
+.h-sub{font-size:22px;font-weight:600;letter-spacing:-.01em;margin:0 0 22px}
+.h-sub+.h-sub{margin-top:0}
+.block+.block{margin-top:72px}
+.reel{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:34px 22px;align-items:start}
+.vcard{min-width:0;display:grid;gap:14px;align-content:start}
+.vcard.wide{grid-column:span 2}
+.media{position:relative;width:100%;border:0;padding:0;border-radius:16px;overflow:hidden;background:var(--soft);cursor:pointer;box-shadow:0 0 0 1px var(--line)}
+.media video,.media img{width:100%;height:100%;object-fit:cover}
+button.media{display:block}
+.media .play{position:absolute;left:14px;bottom:14px;display:inline-flex;align-items:center;gap:8px;background:rgba(248,247,244,.94);color:var(--ink);border-radius:999px;padding:7px 12px 7px 10px;font-size:13px;font-weight:500}
+.media .play i{width:0;height:0;border-left:8px solid currentColor;border-top:5px solid transparent;border-bottom:5px solid transparent}
+.vcard .num{font-size:13px;color:var(--muted)}
+.vcard h3,.card h3{font-size:clamp(21px,2vw,25.6px);font-weight:400;letter-spacing:-.025em;line-height:1.2}
+.vcard .client{font-size:14px;color:var(--muted)}
+.result{display:flex;align-items:baseline;gap:10px;font-size:15px;line-height:1.45;padding-top:12px;border-top:1px solid var(--line)}
+.result .k{flex-shrink:0;font-family:var(--pill);font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding-top:2px}
+.result .v{font-weight:500}
+.vcard p.note{color:var(--muted);font-size:15.5px;line-height:1.55;max-width:52ch}
+.slot{border:1.5px dashed rgba(17,17,16,.25);border-radius:16px;display:grid;place-items:center;text-align:center;color:var(--muted);font-size:14px;padding:20px;background:rgba(255,255,255,.5);aspect-ratio:9/16}
+.slot.over{border-color:var(--ink);background:#fff}
+
+/* carousel card */
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px}
+.carousel{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:36px;align-items:center}
+.stage{position:relative;overflow:hidden;border-radius:12px;background:var(--soft);aspect-ratio:16/9;touch-action:pan-y;user-select:none;cursor:grab}
+.stage:active{cursor:grabbing}
+.rail{display:flex;height:100%;transition:transform .6s cubic-bezier(.65,0,.35,1)}
+.rail figure{margin:0;flex:0 0 100%;height:100%}
+.rail img{width:100%;height:100%;object-fit:cover;pointer-events:none}
+.ctext .num{font-size:13px;color:var(--muted)}
+.ctext h3{margin-top:10px}
+.ctext .client{font-size:14px;color:var(--muted);margin-top:4px}
+.ctext p.note{color:var(--muted);font-size:15.5px;line-height:1.6;margin-top:14px}
+.cnav{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:26px;padding-top:18px;border-top:1px solid var(--line)}
+.count{font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
+.count b{color:var(--ink);font-weight:500}
+.cbtns{display:flex;gap:8px}
+.circ{width:44px;height:44px;border-radius:50%;border:0;background:var(--bg);box-shadow:inset 0 0 0 1px rgba(17,17,16,.14);display:grid;place-items:center;font-size:18px}
+.circ:hover{background:var(--ink);color:var(--bg);box-shadow:none}
+.circ.back .arw{transform:scaleX(-1)}
+.dots{display:flex;gap:6px;margin-top:16px}
+.dots button{width:7px;height:7px;border-radius:50%;border:0;padding:0;background:rgba(17,17,16,.18);transition:width .3s,background .3s}
+.dots button[aria-current="true"]{width:22px;border-radius:999px;background:var(--ink)}
+
+/* single designs */
+.card.design{margin-top:18px}
+.media.flyer{justify-self:center;max-width:420px;aspect-ratio:4/5}
+.media.flyer img{object-fit:contain}
+
+/* before and after */
+.pcard+.pcard{margin-top:18px}
+.pcard .client{font-size:14px;color:var(--muted)}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:20px;align-items:start}
+.shots figure{margin:0;min-width:0}
+.shots figcaption{font-size:14px;color:var(--muted);margin-bottom:8px;min-height:3.2em}
+.shots figcaption b{color:var(--ink);font-weight:600;display:block}
+.pcard.tall .shots{grid-template-columns:repeat(2,minmax(0,320px))}
+.pcard.tall .shots.solo{grid-template-columns:minmax(0,320px)}
+.shots .media img{height:auto}
+.shots.solo{grid-template-columns:minmax(0,320px)}
+.pcard h4{font-size:15px;margin:22px 0 0;padding-top:16px;border-top:1px solid var(--line)}
+.pcard ul{margin-top:10px}
+
+/* what I do cards */
+.cats{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.card .n{font-size:13px;color:var(--muted)}
+.card ul{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:10px}
+.card li{position:relative;padding-left:16px;color:#3B3A37;font-size:15px;line-height:1.55}
+.card li::before{content:"";position:absolute;left:0;top:.72em;width:5px;height:5px;border-radius:50%;background:rgba(17,17,16,.35)}
+
+/* tools arc */
+.tools-head{text-align:center}
+.tools-head .big{font-size:clamp(52px,6.6vw,76px)}
+.tools-head .big span{display:block}
+.tools-head .sub{margin:16px auto 0;max-width:40ch}
+.arc{position:relative;height:400px;margin-top:24px}
+.arc svg.lines{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.arc svg.lines path{fill:none;stroke:rgba(17,17,16,.13);stroke-width:1}
+.tile{position:absolute;transform:translate(-50%,-50%);display:grid;justify-items:center;gap:8px;animation:bob 5s ease-in-out infinite}
+.tile .t{width:58px;height:58px;border-radius:14px;background:#fff;box-shadow:0 1px 2px rgba(17,17,16,.06),0 8px 22px rgba(17,17,16,.07);display:grid;place-items:center;transition:transform .3s}
+.tile .t svg{width:26px;height:26px;fill:none;stroke:var(--ink);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.tile:hover .t{transform:translateY(-4px) scale(1.06)}
+.tile small{font-size:12px;color:var(--muted);white-space:nowrap}
+.tile.core .t{width:84px;height:84px;border-radius:20px;background:var(--ink);box-shadow:0 14px 34px rgba(17,17,16,.28)}
+.tile.core .t span{font-family:var(--script);color:var(--bg);font-size:44px;line-height:1;padding-top:8px}
+@keyframes bob{0%,100%{translate:0 0}50%{translate:0 -6px}}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:8px}
+.contact-grid h3{font-size:17px;font-weight:600;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.reach>div{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 0;border-bottom:1px solid var(--line)}
+.reach small{display:block;font-size:13px;color:var(--muted)}
+.reach a,.reach span.v{font-size:17px;text-decoration:none}
+.chip{border:0;background:var(--bg);box-shadow:inset 0 0 0 1px rgba(17,17,16,.14);border-radius:999px;padding:6px 14px;font-size:13.5px}
+.chip:hover{background:var(--ink);color:var(--bg);box-shadow:none}
+.reach .ico{width:18px;height:18px;fill:none;stroke:var(--muted);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+form .two{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+form label{display:grid;gap:4px;font-size:13px;color:var(--muted);margin-top:16px}
+form input,form textarea{font:inherit;font-size:16px;color:var(--ink);border:0;border-bottom:1px solid rgba(17,17,16,.2);background:transparent;padding:8px 0;outline:none;resize:vertical;border-radius:0}
+form input:focus,form textarea:focus{border-bottom-color:var(--ink)}
+form textarea{min-height:110px}
+.formfoot{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;margin-top:24px}
+.formfoot small{color:var(--muted);font-size:13px}
+footer{border-top:1px solid var(--line);padding:26px 0 36px;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+/* cursor */
+.cur{position:fixed;left:0;top:0;width:38px;height:38px;margin:-19px 0 0 -19px;border-radius:50%;background:rgba(17,17,16,.32);pointer-events:none;z-index:80;transition:width .25s,height .25s,margin .25s,opacity .3s;opacity:0}
+.cur.big{width:64px;height:64px;margin:-32px 0 0 -32px;background:rgba(17,17,16,.16)}
+
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:70;background:rgba(248,247,244,.97);display:none;align-items:center;justify-content:center;padding:72px 20px 40px}
+.lb.open{display:flex}
+.lb .box{display:grid;gap:14px;justify-items:center;max-width:min(94vw,1200px)}
+.lb video,.lb img{max-height:calc(100vh - 170px);width:auto;max-width:100%;border-radius:14px;box-shadow:0 20px 60px rgba(17,17,16,.18)}
+.lb .cap{font-size:15px;text-align:center}
+.lb .cap span{color:var(--muted)}
+.lb .x{position:absolute;top:16px;right:16px}
+
+/* reveal */
+.rv{transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.pre{opacity:0;transform:translateY(18px)}
+
+/* editor */
+
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr;min-height:0;gap:48px;padding-top:40px}
+  .photo{width:min(320px,82%)}
+  .row{grid-template-columns:1fr;gap:14px}
+  .btnrow{padding-left:0}
+  .carousel{grid-template-columns:1fr;gap:24px}
+  .contact-grid{grid-template-columns:1fr;gap:48px}
+  .badge{display:none}
+  .arc{height:360px}
+}
+@media (max-width:640px){
+  .wrap{width:min(1080px,100% - 32px)}
+  .nav .in{width:calc(100% - 24px)}
+  .pills a{padding:.36rem .56rem;font-size:12px}
+  .pills a .num{display:none}
+  .logo{font-size:24px}
+  section{padding:76px 0}
+  .xp>div{grid-template-columns:1fr;gap:4px}
+  .cats{grid-template-columns:1fr}
+  .pcard.wide .shots{grid-template-columns:1fr}
+  .pcard.tall .shots.solo{grid-template-columns:minmax(0,220px)}
+  .card{padding:22px}
+  .reel{grid-template-columns:1fr 1fr;gap:26px 12px}
+  .vcard.wide{grid-column:1/-1}
+  .vcard h3{font-size:18px}
+  .vcard p.note{font-size:14px}
+  .media .play{left:8px;bottom:8px;padding:5px 9px 5px 8px;font-size:12px}
+  .arc{height:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:22px 10px;margin-top:40px}
+  .arc svg.lines{display:none}
+  .tile{position:static;transform:none}
+  .tile.core{grid-column:1/-1;order:-1}
+  form .two{grid-template-columns:1fr;gap:0}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .photo .frame,.photo .shadow,.badge svg.ring,.tile{animation:none}
+  .rv,.rail,.arw svg{transition:none}
+  .rv.pre{opacity:1;transform:none}
+  .cur{display:none}
+}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script type="application/json" id="data">{
+ "v": 3,
+ "profile": {
+  "name": "Rejoice Atong Samuel",
+  "first": "Rejoice",
+  "intro": "Social media manager and freelance content creator. I plan, script, shoot and edit short-form content for brands in Abuja.",
+  "location": "Abuja, Nigeria",
+  "photo": "media/rejoice.jpg",
+  "tagline": "Script, shoot, edit, post. The whole process, done by one person.",
+  "about": [
+   "I'm Rejoice Atong Samuel, a social media manager and freelance content creator. I run social media for Open Hospital, and through Raadaa Partners I've made content for StartupAbuja, Transnetcloud and Xeeraa.",
+   "Most of what I make is short-form video, written for the platform, shot on location and edited in CapCut. I also design carousels and graphics in Canva, and I keep content calendars and content banks so a page never runs dry.",
+   "As a freelancer, I also create video content at events. You can see that work on Instagram at @rheewind_."
+  ]
+ },
+ "experience": [
+  {
+   "org": "Open Hospital",
+   "desc": "Social Media Manager. Calendars, scripts, video and carousels for the hospital's pages.",
+   "dates": "Present"
+  },
+  {
+   "org": "Raadaa Partners International",
+   "desc": "Content Creator & Social Media Handler. Content for StartupAbuja, Transnetcloud and Xeeraa, including paid sign-up campaigns.",
+   "dates": "02/2026 – Present"
+  },
+  {
+   "org": "Xtold Engineering",
+   "desc": "Social Media & Brand Representative. Social content, promotions and customer enquiries.",
+   "dates": "04/2025 – 08/2025"
+  }
+ ],
+ "education": {
+  "org": "University of Abuja",
+  "desc": "BA History and Diplomatic Studies",
+  "dates": "2024"
+ },
+ "work": {
+  "intro": "Short-form video, campaign creative and carousels for healthcare, startup and tech brands."
+ },
+ "projects": [
+  {
+   "id": "sab",
+   "group": "video",
+   "client": "StartupAbuja",
+   "title": "Conference highlight",
+   "note": "Event highlight from the Startup Abuja Conference 2026: speakers, the innovation challenge and the winners on stage.",
+   "result": "2,000+ sign-ups across the StartupAbuja paid campaigns",
+   "media": [
+    {
+     "asset": "media/startupabuja-highlight.mp4",
+     "kind": "video",
+     "poster": "media/startupabuja-highlight.jpg",
+     "ratio": 0.5625
+    }
+   ]
+  },
+  {
+   "id": "ohp",
+   "group": "video",
+   "client": "Open Hospital",
+   "title": "Health tips in Pidgin and English",
+   "note": "Two hosts, one health message, said in Pidgin and in English. Everyday tips on rest, water and work.",
+   "result": "",
+   "media": [
+    {
+     "asset": "media/openhospital-pidgin-english.mp4",
+     "kind": "video",
+     "poster": "media/openhospital-pidgin-english.jpg",
+     "ratio": 0.5625
+    }
+   ]
+  },
+  {
+   "id": "xee",
+   "group": "video",
+   "client": "Xeeraa",
+   "title": "\"Stop juggling\" product ad",
+   "note": "Talking-to-camera ad for Xeeraa, aimed at freelancers juggling clients, invoices and documents.",
+   "result": "",
+   "media": [
+    {
+     "asset": "media/xeeraa-stop-juggling.mp4",
+     "kind": "video",
+     "poster": "media/xeeraa-stop-juggling.jpg",
+     "ratio": 0.5625
+    }
+   ]
+  },
+  {
+   "id": "ohf",
+   "group": "video",
+   "client": "Open Health Foundation",
+   "title": "International Day of the Girl Child",
+   "note": "Explainer on child marriage for the International Day of the Girl Child, with captions and archive footage.",
+   "result": "",
+   "media": [
+    {
+     "asset": "media/openhealth-girl-child.mp4",
+     "kind": "video",
+     "poster": "media/openhealth-girl-child.jpg",
+     "ratio": 0.5625
+    }
+   ]
+  },
+  {
+   "id": "tnc",
+   "group": "video",
+   "client": "Transnetcloud",
+   "title": "Event highlight",
+   "note": "Recap of a Transnetcloud event at Transcorp Hilton Abuja: panels, guests and partners.",
+   "result": "",
+   "media": [
+    {
+     "asset": "media/transnet-highlight.mp4",
+     "kind": "video",
+     "poster": "media/transnet-highlight.jpg",
+     "ratio": 0.5625
+    }
+   ]
+  },
+  {
+   "id": "tnx",
+   "group": "video",
+   "client": "Transnetcloud",
+   "title": "\"What do you need from the cloud?\" explainer",
+   "note": "Talking-to-camera explainer for Transnetcloud's AWS cloud services, inviting businesses and public sector teams to plan their next move.",
+   "result": "",
+   "media": [
+    {
+     "asset": "media/transnet-cloud-explainer.mp4",
+     "kind": "video",
+     "poster": "media/transnet-cloud-explainer.jpg",
+     "ratio": 0.5625
+    }
+   ]
+  },
+  {
+   "id": "tpa",
+   "group": "video",
+   "client": "Test Portal",
+   "title": "\"Stop scrolling\" product ad",
+   "note": "Short talking-to-camera ad for Test Portal, an AI assessment platform for quick tests on the go.",
+   "result": "",
+   "media": [
+    {
+     "asset": "media/testportal-ad.mp4",
+     "kind": "video",
+     "poster": "media/testportal-ad.jpg",
+     "ratio": 0.5625
+    }
+   ]
+  },
+  {
+   "id": "afj",
+   "group": "video",
+   "client": "Abuja International AfroJazz Festival",
+   "title": "Festival recap, 2025",
+   "note": "Recap of the 2025 festival: performers, the crowd and the red-carpet moments.",
+   "result": "",
+   "media": [
+    {
+     "asset": "media/afrojazz-festival-recap.mp4",
+     "kind": "video",
+     "poster": "media/afrojazz-festival-recap.jpg",
+     "ratio": 0.5625
+    }
+   ]
+  },
+  {
+   "id": "bcam",
+   "group": "carousel",
+   "client": "Open Hospital",
+   "title": "Breast Cancer Awareness Month",
+   "note": "Five slides that move from awareness to action: the hook, a WHO fact, the signs, the hope, and a call to get screened.",
+   "media": [
+    {
+     "asset": "media/breast-cancer-1.jpg",
+     "kind": "image"
+    },
+    {
+     "asset": "media/breast-cancer-2.jpg",
+     "kind": "image"
+    },
+    {
+     "asset": "media/breast-cancer-3.jpg",
+     "kind": "image"
+    },
+    {
+     "asset": "media/breast-cancer-4.jpg",
+     "kind": "image"
+    },
+    {
+     "asset": "media/breast-cancer-5.jpg",
+     "kind": "image"
+    }
+   ],
+   "result": ""
+  },
+  {
+   "id": "ohq",
+   "group": "carousel",
+   "client": "Open Hospital",
+   "title": "Open Hospital FAQs",
+   "note": "A single-slide design answering three common questions: whether services are free, who runs the hospital and where it is.",
+   "media": [
+    {
+     "asset": "media/openhospital-faqs.jpg",
+     "kind": "image",
+     "ratio": 0.8
+    }
+   ],
+   "result": ""
+  }
+ ],
+ "services": [
+  {
+   "title": "Short-form video",
+   "points": [
+    "Scripts written for the platform and the audience",
+    "Shot on location, edited in CapCut",
+    "5–10 posts a month at Open Hospital, videos and carousels"
+   ]
+  },
+  {
+   "title": "Content planning",
+   "points": [
+    "Monthly content calendars",
+    "Content banks so posting never stalls",
+    "Ideas tied to each brand's goals"
+   ]
+  },
+  {
+   "title": "Campaign creative",
+   "points": [
+    "Ad scripts and creative for paid campaigns",
+    "StartupAbuja campaigns brought in 2,000+ sign-ups",
+    "Product features turned into short, watchable stories"
+   ]
+  },
+  {
+   "title": "Carousels & graphics",
+   "points": [
+    "Carousels that explain a topic in a few swipes",
+    "Social graphics and promo visuals in Canva",
+    "One consistent look across a brand's posts"
+   ]
+  }
+ ],
+ "tools": {
+  "intro": "The kit behind every post, from the first line of the script to the final upload.",
+  "items": [
+   {
+    "name": "Scripts",
+    "icon": "pen"
+   },
+   {
+    "name": "Shooting",
+    "icon": "camera"
+   },
+   {
+    "name": "CapCut",
+    "icon": "cut"
+   },
+   {
+    "name": "Canva",
+    "icon": "brush"
+   },
+   {
+    "name": "Carousels",
+    "icon": "layers"
+   },
+   {
+    "name": "Calendars",
+    "icon": "calendar"
+   },
+   {
+    "name": "Instagram",
+    "icon": "grid"
+   },
+   {
+    "name": "TikTok",
+    "icon": "note"
+   }
+  ]
+ },
+ "contact": {
+  "email": "rheesam22@gmail.com",
+  "phone": "+234 814 714 8445",
+  "instagram": "@rheewind_",
+  "tiktok": "",
+  "linkedin": "",
+  "cv": "media/Rejoice-Atong-Samuel-CV.pdf",
+  "intro": "Email is the quickest way to reach me. Or leave a message here and it opens in your email app, ready to send."
+ },
+ "pages": {
+  "intro": "Open Hospital's social pages, shown with the screens and numbers behind them.",
+  "items": [
+   {
+    "platform": "Instagram",
+    "account": "Open Hospital",
+    "shape": "tall",
+    "before": {
+     "img": "media/pages-instagram-before.jpg",
+     "label": "Before",
+     "caption": "Profile, with 30-day views"
+    },
+    "after": {
+     "img": "media/pages-instagram-after.jpg",
+     "label": "After",
+     "caption": "Dashboard, 29 Nov – 28 Dec 2026"
+    },
+    "changes": [
+     "Followers: 21 → over 900 in 2 months",
+     "Views in 30 days: about 1,300 → 79,814, through a paid partnership",
+     "Net new followers in the latest 30 days: 736"
+    ]
+   },
+   {
+    "platform": "LinkedIn",
+    "account": "The Open Hospital",
+    "shape": "wide",
+    "before": {
+     "img": "media/pages-linkedin-before.jpg",
+     "label": "Before",
+     "caption": "Page dashboard, 7-day view"
+    },
+    "after": {
+     "img": "media/pages-linkedin-after.jpg",
+     "label": "After",
+     "caption": "Page dashboard, 7-day view"
+    },
+    "changes": [
+     "Page appearances: 130 → 807",
+     "Post impressions: 234 → 685",
+     "New followers: 8 → 8",
+     "Page visitors: 37 → 24",
+     "79 followers at the later date"
+    ]
+   },
+   {
+    "platform": "X",
+    "account": "@Openhospital247",
+    "shape": "tall",
+    "before": {
+     "img": "media/pages-x-before.jpg",
+     "label": "Before",
+     "caption": "Profile page"
+    },
+    "after": {
+     "img": "media/pages-x-current.jpg",
+     "label": "After",
+     "caption": "Profile page"
+    },
+    "changes": [
+     "Followers: 12 → 210 within 2 months",
+     "Following: 1 → 4"
+    ]
+   }
+  ]
+ }
+}</script>
+<script id="app">
+(function(){
+"use strict";
+var state = JSON.parse(document.getElementById("data").textContent);
+var root = document.getElementById("root");
+var editing=false, slide=0;
+var ARROW='<span class="arw" aria-hidden="true"><svg viewBox="0 0 28 16"><path d="M1.5 8h25M26.5 8c-3.4-.7-6.2-2.7-7.6-6M26.5 8c-3.4.7-6.2 2.7-7.6 6"/></svg><svg viewBox="0 0 28 16"><path d="M1.5 8h25M26.5 8c-3.4-.7-6.2-2.7-7.6-6M26.5 8c-3.4.7-6.2 2.7-7.6 6"/></svg></span>';
+var ICONS={
+  pen:'<path d="M4 20l4-1 11-11-3-3L5 16l-1 4z"/><path d="M14 6l3 3"/>',
+  camera:'<rect x="3" y="7" width="18" height="13" rx="3"/><path d="M8 7l1.5-3h5L16 7"/><circle cx="12" cy="13.5" r="3.5"/>',
+  cut:'<circle cx="6" cy="17" r="3"/><circle cx="18" cy="17" r="3"/><path d="M8.2 15L19 4M15.8 15L5 4"/>',
+  brush:'<path d="M14 4l6 6-8.5 8.5a3 3 0 01-4.2 0l-1.8-1.8a3 3 0 010-4.2z"/><path d="M4 20c1-3 2.5-4 4-4"/>',
+  layers:'<path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/>',
+  calendar:'<rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/>',
+  grid:'<rect x="3.5" y="3.5" width="17" height="17" rx="4"/><path d="M3.5 9.5h17M3.5 14.5h17M9.5 3.5v17M14.5 3.5v17"/>',
+  note:'<path d="M9 18V5l10-2v13"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/>',
+  link:'<path d="M10 14a4 4 0 005.7 0l3-3a4 4 0 00-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 00-5.7 0l-3 3a4 4 0 005.7 5.7l1-1"/>'
+};
+
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c];});}
+function get(p){return p.split(".").reduce(function(o,k){return o==null?o:o[k];},state);}
+function set(p,v){var ks=p.split(".");var o=state;for(var i=0;i<ks.length-1;i++)o=o[ks[i]];o[ks[ks.length-1]]=v;}
+function B(path,tag,cls,attrs){return "<"+tag+(cls?' class="'+cls+'"':"")+(attrs||"")+' data-bind="'+path+'">'+esc(get(path))+"</"+tag+">";}
+function blob(id){return id;}
+function pad(n){return (n<10?"0":"")+n;}
+function uid(){return "x"+Math.random().toString(36).slice(2,9);}
+function icon(k,cls){return '<svg viewBox="0 0 24 24" class="'+(cls||"")+'" aria-hidden="true">'+(ICONS[k]||ICONS.pen)+'</svg>';}
+function visible(group){return state.projects.filter(function(p){return p.group===group && (editing || p.media.length);});}
+function carousel(){return state.projects.filter(function(p){return p.group==="carousel" && p.media.length;})[0];}
+function socialUrl(k,v){ if(!v) return ""; if(/^https?:\/\//i.test(v)) return v; var h=v.replace(/^@/,""); return {instagram:"https://instagram.com/"+h,tiktok:"https://www.tiktok.com/@"+h,linkedin:"https://www.linkedin.com/in/"+h}[k]||("https://"+h); }
+function initials(){var p=state.profile.name.trim().split(/\s+/);return p[0].charAt(0)+(p.length>1?p[p.length-1].charAt(0):"");}
+
+/* ---------- sections ---------- */
+function nav(){
+  var items=[["home","Home"],["about","About"],["work","Work"],["pages","Pages"],["tools","Tools"],["contact","Contact"]];
+  return '<nav class="nav" aria-label="Sections"><div class="in"><a class="logo" href="#home" aria-label="'+esc(state.profile.name)+', back to top">'+esc(initials())+'</a><ul class="pills">'+
+    items.map(function(it,i){return '<li><a href="#'+it[0]+'" data-sec="'+it[0]+'"'+(i===0?' class="on"':'')+'><span class="num">00'+(i+1)+'</span>'+it[1]+'</a></li>';}).join("")+'</ul></div></nav>';
+}
+
+function hero(){
+  var p=state.profile;
+  return '<header class="wrap hero" id="home"><div class="rv">'+
+    '<h1>Hi, I\'m<br>'+B("profile.first","span")+'.</h1>'+
+    B("profile.intro","p")+
+    '<a class="btn" href="#work">See my work '+ARROW+'</a></div>'+
+    '<div class="photo rv"><div class="frame">'+(p.photo?'<img src="'+esc(blob(p.photo))+'" alt="'+esc(p.name)+'">':'<div class="empty">Add your photo</div>')+'</div><div class="shadow"></div>'+'</div></header>';
+}
+
+function about(){
+  var c=state.contact;
+  return '<section id="about"><div class="wrap"><div class="shead rv"><div><h2>About</h2>'+B("profile.tagline","p","sub")+'</div></div>'+
+    '<div class="rows rv">'+
+      '<div class="row"><h3>Hello</h3><div class="body">'+state.profile.about.map(function(t,i){return B("profile.about."+i,"p");}).join("")+'</div></div>'+
+      '<div class="row"><h3>Experience</h3><div class="xp">'+state.experience.map(function(x,i){
+        return '<div>'+B("experience."+i+".org","b")+'<span>'+B("experience."+i+".desc","span")+B("experience."+i+".dates","span","d")+'</span></div>';}).join("")+'</div></div>'+
+      '<div class="row"><h3>Education</h3><div class="xp"><div>'+B("education.org","b")+'<span>'+B("education.desc","span")+B("education.dates","span","d")+'</span></div></div></div>'+
+    '</div>'+
+    '<div class="btnrow">'+(c.cv?'<a class="btn" href="'+esc(blob(c.cv))+'" rel="noopener">Resume '+ARROW+'</a>':'<span class="btn grey" aria-disabled="true">Resume (coming soon)</span>')+
+      '<a class="btn" href="#contact">Get in touch '+ARROW+'</a>'+
+      '</div>'+
+    '</div></section>';
+}
+
+function result(pi){
+  var p=state.projects[pi]; if(p.result==null) p.result="";
+  if(!p.result && !editing) return "";
+  return '<div class="result"><span class="k">Result</span>'+B("projects."+pi+".result","span","v")+'</div>';
+}
+function videoCard(p,i){
+  var pi=state.projects.indexOf(p), m=p.media[0];
+  var r=m?(m.ratio||0.5625):0.5625;
+  var vis=m?'<button class="media" data-open="'+esc(p.id)+'" style="aspect-ratio:'+r+'" aria-label="Play '+esc(p.title)+'">'+
+      '<video src="'+esc(blob(m.asset))+'"'+(m.poster?' poster="'+esc(blob(m.poster))+'"':'')+' muted playsinline loop preload="none"></video>'+
+      '<span class="play"><i></i><span data-dur="'+esc(p.id)+'">Play</span></span></button>'
+    :'<div class="slot" data-drop="'+esc(p.id)+'">Drop the '+esc(p.client)+' video here</div>';
+  return '<article class="vcard rv'+(r>1?" wide":"")+'">'+vis+
+    '<div><span class="num">'+pad(i+1)+'</span>'+B("projects."+pi+".title","h3")+B("projects."+pi+".client","p","client")+'</div>'+
+    ((p.note||editing)?B("projects."+pi+".note","p","note"):"")+result(pi)+'</article>';
+}
+
+function carouselCard(){
+  var list=visible("carousel"); if(!list.length) return "";
+  return list.map(function(p,k){
+    if(p.media.length===1) return designCard(p,k);
+    var pi=state.projects.indexOf(p), n=p.media.length;
+    if(!n) return '<div class="card rv"><div class="slot" style="aspect-ratio:16/9" data-drop="'+esc(p.id)+'">Drop the carousel slides here</div>'+B("projects."+pi+".title","h3")+'</div>';
+    var isMain=p===carousel(); var s=isMain?slide:0;
+    return '<div class="card rv"><div class="carousel"><div><div class="stage" id="'+(isMain?"stage":"")+'" tabindex="0" data-proj="'+esc(p.id)+'" aria-roledescription="carousel" aria-label="'+esc(p.title)+'"><div class="rail"'+(isMain?' id="rail"':'')+'>'+
+      p.media.map(function(m,i){return '<figure><img src="'+esc(blob(m.asset))+'" alt="'+esc(p.title)+', slide '+(i+1)+' of '+n+'" draggable="false"'+(i?' loading="lazy"':'')+'></figure>';}).join("")+
+      '</div></div>'+(isMain?'<div class="dots" id="dots">'+p.media.map(function(m,i){return '<button data-go="'+i+'" aria-label="Slide '+(i+1)+'" aria-current="'+(i===s)+'"></button>';}).join("")+'</div>':"")+'</div>'+
+      '<div class="ctext"><span class="num">'+pad(visible("video").length+k+1)+' · Carousel</span>'+B("projects."+pi+".title","h3")+B("projects."+pi+".client","p","client")+B("projects."+pi+".note","p","note")+(p.result||editing?'<div style="margin-top:16px">'+result(pi)+'</div>':"")+
+      (isMain?'<div class="cnav"><span class="count" id="count"><b>'+pad(s+1)+'</b> / '+pad(n)+'</span><div class="cbtns"><button class="circ back" data-step="-1" aria-label="Previous slide">'+ARROW+'</button><button class="circ" data-step="1" aria-label="Next slide">'+ARROW+'</button></div></div>':"")+
+      '</div></div></div>';
+  }).join("");
+}
+
+function designCard(p,k){
+  var pi=state.projects.indexOf(p);
+  return '<div class="card rv design"><div class="carousel"><button class="media flyer" data-img="'+esc(p.id)+'" aria-label="View '+esc(p.title)+'"><img src="'+esc(blob(p.media[0].asset))+'" alt="'+esc(p.title)+' design" loading="lazy"></button>'+
+    '<div class="ctext"><span class="num">'+pad(visible("video").length+k+1)+' · Design</span>'+B("projects."+pi+".title","h3")+B("projects."+pi+".client","p","client")+B("projects."+pi+".note","p","note")+'</div></div></div>';
+}
+
+function pages(){
+  var P=state.pages; if(!P) return "";
+  function shot(it,side,path){
+    var x=it[side]; if(!x) return "";
+    var alt=it.platform+" "+x.label.toLowerCase()+": "+x.caption;
+    return '<figure><figcaption><b>'+esc(x.label)+'</b> '+B(path+"."+side+".caption","span")+'</figcaption><button class="media" data-shot="'+esc(x.img)+'" data-alt="'+esc(alt)+'" aria-label="Enlarge '+esc(alt)+'"><img src="'+esc(blob(x.img))+'" alt="'+esc(alt)+'" loading="lazy"></button></figure>';
+  }
+  return '<section id="pages"><div class="wrap"><div class="shead rv"><div><h2>Before and after</h2>'+B("pages.intro","p","sub")+'</div></div>'+
+    P.items.map(function(it,i){var path="pages.items."+i;
+      return '<div class="card rv pcard '+esc(it.shape)+'"><h3>'+esc(it.platform)+'</h3><p class="client">'+esc(it.account)+'</p><div class="shots'+(it.before?'':' solo')+'">'+shot(it,"before",path)+shot(it,"after",path)+'</div>'+
+        '<h4>'+(it.before?"What changed":"Where the page stands")+'</h4><ul>'+it.changes.map(function(t,j){return B(path+".changes."+j,"li");}).join("")+'</ul></div>';}).join("")+
+    '</div></section>';
+}
+
+function work(){
+  var vids=visible("video");
+  return '<section id="work"><div class="wrap">'+
+    '<div class="shead rv"><div><h2>Work</h2>'+B("work.intro","p","sub")+'</div>'+
+    '<a class="badge" href="#contact" aria-label="Get in touch"><svg class="ring" viewBox="0 0 132 132" aria-hidden="true"><defs><path id="ring" d="M66,66 m-52,0 a52,52 0 1,1 104,0 a52,52 0 1,1 -104,0"/></defs><text><textPath href="#ring" textLength="320" lengthAdjust="spacing">GET IN TOUCH • GET IN TOUCH •</textPath></text></svg><span class="mid">'+ARROW+'</span></a></div>'+
+    (vids.length?'<div class="block"><h3 class="h-sub rv">Videos</h3><div class="reel">'+vids.map(videoCard).join("")+'</div></div>':"")+
+    (visible("carousel").length?'<div class="block"><h3 class="h-sub rv">Designs and Carousels</h3>'+carouselCard()+'</div>':"")+
+    '<div class="block"><h3 class="h-sub rv">What I do</h3><div class="cats">'+state.services.map(function(s,i){
+      return '<div class="card rv"><span class="n">'+pad(i+1)+'</span>'+B("services."+i+".title","h3")+'<ul>'+s.points.map(function(t,j){return B("services."+i+".points."+j,"li");}).join("")+'</ul></div>';}).join("")+'</div></div>'+
+    '</div></section>';
+}
+
+/* tiles sit on a wide smile-shaped arc; every line runs back to the center tile */
+function tools(){
+  var items=state.tools.items, n=items.length, cx=50, cy=80;
+  var pos=items.map(function(t,i){
+    var half=n/2, t2=i<half?-(half-i)/half:(i-half+1)/half;
+    var x=cx+t2*45, y=cy-Math.pow(Math.abs(t2),1.5)*58+(i%2?7:-3);
+    return [x,y];
+  });
+  function curve(x,y){ return '<path d="M'+cx+' '+cy+' C'+(cx+(x-cx)*.35)+' '+(cy+2)+' '+(cx+(x-cx)*.75)+' '+(y+(cy-y)*.55)+' '+x+' '+y+'" vector-effect="non-scaling-stroke"/>'; }
+  var fan=[-56,-50,50,56].map(function(dx,i){ return curve(cx+dx, cy-[70,46,46,70][i]); }).join("");
+  var lines=pos.map(function(p){ return curve(p[0],p[1]); }).join("");
+  return '<section id="tools"><div class="wrap"><div class="tools-head rv"><h2 class="big"><span>Tools</span><span>I use</span></h2>'+B("tools.intro","p","sub")+'</div>'+
+    '<div class="arc rv"><svg class="lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">'+fan+lines+'</svg>'+
+    items.map(function(t,i){return '<div class="tile" style="left:'+pos[i][0].toFixed(2)+'%;top:'+pos[i][1].toFixed(2)+'%;animation-delay:'+(-i*0.6)+'s"><div class="t">'+icon(t.icon)+'</div>'+B("tools.items."+i+".name","small")+'</div>';}).join("")+
+    '<div class="tile core" style="left:'+cx+'%;top:'+cy+'%"><div class="t"><span>'+esc(initials().charAt(0))+'</span></div></div>'+
+    '</div></div></section>';
+}
+
+function contact(){
+  var c=state.contact;
+  var rows=[];
+  if(c.email) rows.push('<div><div><small>Email</small><a href="mailto:'+esc(c.email)+'">'+esc(c.email)+'</a></div><button class="chip" data-copy="'+esc(c.email)+'">Copy</button></div>');
+  if(c.phone) rows.push('<div><div><small>Phone</small><a href="tel:'+esc(c.phone.replace(/\s/g,""))+'">'+esc(c.phone)+'</a></div><button class="chip" data-copy="'+esc(c.phone)+'">Copy</button></div>');
+  [["instagram","Instagram"],["tiktok","TikTok"],["linkedin","LinkedIn"]].forEach(function(s){ if(c[s[0]]) rows.push('<div><div><small>'+s[1]+'</small><a href="'+esc(socialUrl(s[0],c[s[0]]))+'" rel="noopener">'+esc(c[s[0]].replace(/^https?:\/\/(www\.)?/,""))+'</a></div>'+icon("link","ico")+'</div>'); });
+  return '<section id="contact"><div class="wrap"><div class="shead rv"><div><h2>Contact</h2>'+B("contact.intro","p","sub")+'</div></div>'+
+    '<div class="contact-grid rv"><div><h3>Reach me directly</h3><div class="reach">'+rows.join("")+'</div>'+
+      '</div>'+
+    '<div><h3>Send a message</h3><form id="msg" novalidate><div class="two"><label for="f-name">Name<input id="f-name" autocomplete="name"></label><label for="f-mail">Email<input id="f-mail" type="email" autocomplete="email"></label></div>'+
+      '<label for="f-text">Message<textarea id="f-text"></textarea></label>'+
+      '<div class="formfoot"><a class="btn" id="f-send" href="mailto:'+esc(c.email)+'">Send message '+ARROW+'</a><small>Opens your email app with this filled in.</small></div></form></div></div>'+
+    '</div></section><footer><div class="wrap"><span>© '+new Date().getFullYear()+' '+esc(state.profile.name)+'</span><span>'+esc(state.profile.location)+'</span></div></footer>';
+}
+
+function shell(){
+  return '<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Viewer"><button class="circ x" data-close aria-label="Close">✕</button><div class="box" id="lbbox"></div></div>'+
+    '<div class="cur" id="cur" aria-hidden="true"></div>';
+}
+
+function render(){
+  var y=window.scrollY;
+  root.innerHTML=nav()+hero()+about()+work()+pages()+tools()+contact()+shell();
+  wire(); spy(); reveal(); goSlide(slide,true);
+  window.scrollTo(0,y);
+}
+
+/* ---------- carousel ---------- */
+function goSlide(i,instant){
+  var p=carousel(); if(!p) return; var n=p.media.length; slide=(i%n+n)%n;
+  var rail=document.getElementById("rail"); if(!rail) return;
+  if(instant){rail.style.transition="none"; requestAnimationFrame(function(){rail.style.transition="";});}
+  rail.style.transform="translateX("+(-slide*100)+"%)";
+  document.getElementById("count").innerHTML="<b>"+pad(slide+1)+"</b> / "+pad(n);
+  root.querySelectorAll("#dots button").forEach(function(b){b.setAttribute("aria-current",String(+b.dataset.go===slide));});
+}
+
+/* ---------- lightbox ---------- */
+function openLb(html){ document.getElementById("lbbox").innerHTML=html; document.getElementById("lb").classList.add("open"); document.querySelector("#lb .x").focus(); }
+function closeLb(){ document.getElementById("lb").classList.remove("open"); document.getElementById("lbbox").innerHTML=""; }
+
+/* ---------- nav + reveal + cursor ---------- */
+var obs, robs;
+function spy(){
+  if(obs) obs.disconnect(); if(!("IntersectionObserver" in window)) return;
+  var links=root.querySelectorAll(".pills a");
+  obs=new IntersectionObserver(function(es){es.forEach(function(e){ if(e.isIntersecting) links.forEach(function(a){a.classList.toggle("on",a.dataset.sec===e.target.id);}); });},{rootMargin:"-45% 0px -50% 0px"});
+  links.forEach(function(a){var el=document.getElementById(a.dataset.sec); if(el) obs.observe(el);});
+}
+function reveal(){
+  if(robs) robs.disconnect();
+  if(editing || !("IntersectionObserver" in window) || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  var vh=window.innerHeight;
+  robs=new IntersectionObserver(function(es){es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.remove("pre"); robs.unobserve(e.target);} });},{rootMargin:"0px 0px -8% 0px"});
+  root.querySelectorAll(".rv").forEach(function(el){ if(el.getBoundingClientRect().top>vh){ el.classList.add("pre"); robs.observe(el);} });
+}
+(function cursor(){
+  if(!matchMedia("(pointer: fine)").matches || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  var x=-100,y=-100,cx=-100,cy=-100;
+  document.addEventListener("pointermove",function(e){ x=e.clientX; y=e.clientY; var c=document.getElementById("cur"); if(c){ c.style.opacity=1; c.classList.toggle("big", !!e.target.closest("a,button,label,.media,.stage")); } });
+  document.addEventListener("pointerleave",function(){ var c=document.getElementById("cur"); if(c) c.style.opacity=0; });
+  (function loop(){ cx+=(x-cx)*.16; cy+=(y-cy)*.16; var c=document.getElementById("cur"); if(c) c.style.transform="translate("+cx+"px,"+cy+"px)"; requestAnimationFrame(loop); })();
+})();
+
+/* ---------- events ---------- */
+function on(sel,ev,fn){ root.querySelectorAll(sel).forEach(function(el){ el.addEventListener(ev,function(e){ fn(el,e); }); }); }
+function wire(){
+  on("[data-step]","click",function(b){ goSlide(slide + +b.dataset.step); });
+  on("#dots [data-go]","click",function(b){ goSlide(+b.dataset.go); });
+  on("[data-open]","click",function(b){
+    if(editing) return; var p=state.projects.filter(function(x){return x.id===b.dataset.open;})[0]; if(!p) return; var m=p.media[0];
+    openLb('<video src="'+esc(blob(m.asset))+'" controls autoplay playsinline'+(m.poster?' poster="'+esc(blob(m.poster))+'"':'')+'></video><p class="cap">'+esc(p.title)+' <span>· '+esc(p.client)+'</span></p>');
+  });
+  root.querySelectorAll(".media video").forEach(function(v){
+    v.addEventListener("loadedmetadata",function(){ var t=v.parentNode.querySelector("[data-dur]"); if(t&&isFinite(v.duration)){ var s=Math.round(v.duration); t.textContent=Math.floor(s/60)+":"+pad(s%60);} });
+    v.preload="metadata";
+    if(matchMedia("(hover:hover)").matches && !matchMedia("(prefers-reduced-motion: reduce)").matches){
+      v.parentNode.addEventListener("mouseenter",function(){ var pr=v.play(); if(pr&&pr.catch) pr.catch(function(){}); });
+      v.parentNode.addEventListener("mouseleave",function(){ v.pause(); });
+    }
+  });
+  on("[data-img]","click",function(b){ if(editing) return; var p=state.projects.filter(function(x){return x.id===b.dataset.img;})[0];
+    openLb('<img src="'+esc(blob(p.media[0].asset))+'" alt="'+esc(p.title)+'"><p class="cap">'+esc(p.title)+' <span>· '+esc(p.client)+'</span></p>'); });
+  on("[data-shot]","click",function(b){ if(editing) return; openLb('<img src="'+esc(blob(b.dataset.shot))+'" alt="'+esc(b.dataset.alt)+'"><p class="cap">'+esc(b.dataset.alt)+'</p>'); });
+  var st=document.getElementById("stage");
+  if(st){
+    var x0=null;
+    st.addEventListener("pointerdown",function(e){ x0=e.clientX; });
+    st.addEventListener("pointerup",function(e){ if(x0===null) return; var d=e.clientX-x0; x0=null;
+      if(Math.abs(d)>40) goSlide(slide+(d<0?1:-1));
+      else if(!editing){ var p=carousel(); openLb('<img src="'+esc(blob(p.media[slide].asset))+'" alt="'+esc(p.title)+', slide '+(slide+1)+'"><p class="cap">'+esc(p.title)+' <span>· slide '+(slide+1)+' of '+p.media.length+'</span></p>'); } });
+    st.addEventListener("pointercancel",function(){ x0=null; });
+    st.addEventListener("keydown",function(e){ if(e.key==="ArrowLeft"){goSlide(slide-1);e.preventDefault();} if(e.key==="ArrowRight"){goSlide(slide+1);e.preventDefault();} });
+  }
+  var lb=document.getElementById("lb");
+  lb.addEventListener("click",function(e){ if(e.target===lb || e.target.closest("[data-close]")) closeLb(); });
+  on("[data-copy]","click",function(b){
+    var t=b.dataset.copy, done=function(){ b.textContent="Copied"; setTimeout(function(){b.textContent="Copy";},1600); };
+    try{ navigator.clipboard.writeText(t).then(done,function(){ b.textContent="Select it to copy"; }); }catch(e){ b.textContent="Select it to copy"; }
+  });
+  var send=document.getElementById("f-send");
+  function compose(){
+    var n=document.getElementById("f-name").value.trim(), m=document.getElementById("f-mail").value.trim(), t=document.getElementById("f-text").value.trim();
+    var body=t+(n||m?"\n\n"+n+(m?" ("+m+")":""):"");
+    send.href="mailto:"+state.contact.email+"?subject="+encodeURIComponent("Hello from "+(n||"your portfolio"))+"&body="+encodeURIComponent(body);
+  }
+  ["f-name","f-mail","f-text"].forEach(function(id){ document.getElementById(id).addEventListener("input",compose); });
+}
+document.addEventListener("keydown",function(e){ var lb=document.getElementById("lb"); if(lb&&lb.classList.contains("open")&&e.key==="Escape") closeLb(); });
+render();
+})();
+</script>
+</body>
+</html>
